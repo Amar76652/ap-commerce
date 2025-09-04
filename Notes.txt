@@ -1,0 +1,20 @@
+1. Config Server
+2. Eureka Server
+3. Gateway
+4. Authentication(focus)
+5. Distributed logging(focus)
+6. Product Service
+7. Order Service
+8. Swagger ( inverse )
+----
+1. Interser4vice communication
+    - synchronous communication (web, rest, feign) any one(preferred feign)
+
+    - asynchronous communication (messaging, kafka, rabbitmq) any one(preferred kafka)
+
+    - How will my inerservice communication flow will get executed.
+        - i) through gateway first(if authentication is needed for every service communication
+        - ii) without gateway(means authentication is already done).
+
+2. Gateway
+- apply filter to some request's header(UUID).
