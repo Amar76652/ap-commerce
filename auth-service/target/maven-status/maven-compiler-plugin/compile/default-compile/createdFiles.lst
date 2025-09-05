@@ -1,0 +1,3 @@
+com\apcommerce\auth\service\AuthService.class
+com\apcommerce\auth\controller\AuthController.class
+com\apcommerce\auth\AuthServiceApplication.class

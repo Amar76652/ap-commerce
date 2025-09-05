@@ -8,10 +8,10 @@ spring:
     config:
       server:
         git:
-          uri: file://${user.home}/git/config-repo
+          uri: https://github.com/Amar76652/config-repository.git
           default-label: main
-        native:
-          search-locations: classpath:/config
+          search-paths: ap-commerce
+#          clone-on-start: true
 
 management:
   endpoints:

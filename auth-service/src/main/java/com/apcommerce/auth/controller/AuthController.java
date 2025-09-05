@@ -16,6 +16,13 @@ public class AuthController {
 
     @PostMapping("/login")
     public ResponseEntity<Map<String, String>> login(@RequestBody Map<String, String> credentials) {
+        System.out.println("=== AUTH DEBUG ===");
+        System.out.println("Received credentials map: " + credentials);
+        System.out.println("Map size: " + (credentials != null ? credentials.size() : "null"));
+        if (credentials == null) {
+            System.out.println("ERROR: credentials map is null");
+            return ResponseEntity.badRequest().body(Map.of("error", "No credentials provided"));
+        }
         String username = credentials.get("username");
         String password = credentials.get("password");
 
@@ -23,7 +30,8 @@ public class AuthController {
         if (token != null) {
             return ResponseEntity.ok(Map.of("token", token));
         }
-        return ResponseEntity.unprocessableEntity().build();
+        return ResponseEntity.status(401)
+                .body(Map.of("error", "Invalid credentials"));
     }
 
     @PostMapping("/validate")
