@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: stock-streaming-service
+  config:
+    import: configserver:http://localhost:8888

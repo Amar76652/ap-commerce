@@ -28,6 +28,7 @@
         <module>auth-service</module>
         <module>product-service</module>
         <module>order-service</module>
+        <module>stock-streaming-service</module>
     </modules>
 
     <dependencyManagement>
